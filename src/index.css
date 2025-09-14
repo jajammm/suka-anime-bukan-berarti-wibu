@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles or overrides */
+body {
+  @apply min-h-screen font-sans antialiased;
+}
+
